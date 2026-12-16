@@ -354,3 +354,41 @@ p { margin: 0; }
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- Ajouts : contexte des projets, autres projets, parcours, pied de page ---------- */
+.tag { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ctx {
+  font-size: .68rem; letter-spacing: .06em; padding: 2px 8px; border-radius: 999px;
+  color: var(--muted); border: 1px solid var(--line-2); text-transform: none; font-weight: 600;
+}
+.proj-link {
+  align-self: flex-start; margin-top: 12px; display: inline-flex; align-items: center; gap: 8px;
+  font-weight: 700; font-size: .88rem; color: var(--accent);
+}
+.proj-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.other { margin-top: 44px; padding: 26px 28px; border-radius: var(--radius); border: 1px dashed var(--line-2); }
+.other h3 { font-size: 1.1rem; margin-bottom: 18px; }
+.other h3 span { color: var(--muted); font-family: var(--body); font-weight: 500; font-size: .9rem; margin-left: 8px; }
+.other-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 28px; }
+.other-grid li { display: flex; gap: 14px; align-items: flex-start; }
+.other-grid i { font-size: 1.15rem; color: var(--accent-2); margin-top: 2px; }
+.other-grid b { display: block; font-size: .96rem; }
+.other-grid span { color: var(--muted); font-size: .88rem; }
+
+.tl-label { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: .9rem; color: var(--text); margin: 4px 0 16px; }
+.tl-label i { color: var(--accent); }
+.timeline + .tl-label { margin-top: 8px; }
+.timeline h3 em { font-style: normal; font-weight: 500; color: var(--muted); font-family: var(--body); font-size: .9rem; }
+
+.footer-links { display: flex; gap: 10px; }
+.footer-links a {
+  display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px;
+  border: 1px solid var(--line-2); transition: .2s;
+}
+.footer-links a:hover { border-color: var(--accent); color: var(--accent); }
+
+@media (max-width: 860px) {
+  .other-grid { grid-template-columns: 1fr; }
+  .footer-in { flex-direction: column; gap: 16px; text-align: center; }
+}

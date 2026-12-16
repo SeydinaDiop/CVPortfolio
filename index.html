@@ -93,7 +93,7 @@
             <img src="assets/img/profile.jpg" alt="Portrait de Seydina Laye Diop" width="420" height="420">
           </div>
           <div class="float-card fc-1"><i class="bi bi-shield-check"></i><div><b>Identités &amp; accès</b><span>IAM · PAM · MFA</span></div></div>
-          <div class="float-card fc-2"><i class="bi bi-broadcast"></i><div><b>Détection</b><span>SIEM · MITRE ATT&amp;CK</span></div></div>
+          <div class="float-card fc-2"><i class="bi bi-broadcast"></i><div><b>Analyste SOC</b><span>SIEM · MITRE ATT&amp;CK</span></div></div>
           <div class="float-card fc-3"><i class="bi bi-trophy"></i><div><b>Top 2 %</b><span>TryHackMe</span></div></div>
         </div>
       </div>
@@ -101,8 +101,8 @@
       <div class="wrap">
         <ul class="stats">
           <li><b>Bac+5</b><span>Ingénieur UTT</span></li>
-          <li><b>2</b><span>expériences en cybersécurité</span></li>
-          <li><b>200+</b><span>labs pratiques TryHackMe</span></li>
+          <li><b>12 mois</b><span>d'expérience en cybersécurité</span></li>
+          <li><b>200+</b><span>labs pratiques TryHackMe · Root&#8209;Me · Labshock</span></li>
           <li><b>B2</b><span>anglais professionnel</span></li>
         </ul>
       </div>
@@ -260,7 +260,7 @@
           <article class="quality reveal">
             <i class="bi bi-search"></i>
             <h3>Curieux</h3>
-            <p>Je me forme en continu : plus de 200 labs sur TryHackMe (top 2 % mondial), des challenges sur Root-Me et une veille régulière sur les menaces.</p>
+            <p>Je me forme en continu : plus de 200 labs pratiques sur TryHackMe (top 2 % mondial), Root-Me et Labshock, et une veille régulière sur les menaces.</p>
           </article>
           <article class="quality reveal">
             <i class="bi bi-compass"></i>
@@ -304,28 +304,39 @@
           <button class="filter is-active" data-filter="all">Tous</button>
           <button class="filter" data-filter="cyber">Cybersécurité</button>
           <button class="filter" data-filter="infra">Réseaux &amp; cloud</button>
-          <button class="filter" data-filter="dev">Développement &amp; data</button>
         </div>
 
         <div class="project-grid" id="projectGrid">
           <article class="project reveal" data-cat="cyber">
             <div class="thumb"><img src="assets/img/portfolio/coffre.jpeg" alt="Illustration du projet PKI et coffre-fort numérique" loading="lazy"></div>
             <div class="body">
-              <p class="tag">Cybersécurité</p>
+              <p class="tag">Cryptographie<span class="ctx">Projet académique</span></p>
               <h3>Mini PKI &amp; coffre-fort numérique</h3>
               <p><b>Problème :</b> protéger des données sensibles et garantir la confiance dans les échanges.</p>
-              <p><b>Solution :</b> autorité de certification (émission, vérification, révocation) et coffre-fort chiffré en Python.</p>
+              <p><b>Solution :</b> autorité de certification (émission, vérification, révocation de certificats) et coffre-fort chiffré développés en Python.</p>
               <ul class="chips sm"><li>Python</li><li>PKI</li><li>X.509</li><li>Chiffrement</li></ul>
+              <a class="proj-link" href="https://github.com/SeydinaDiop/Cryptographie_Coffre-fort" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i> Voir le code</a>
+            </div>
+          </article>
+
+          <article class="project reveal" data-cat="cyber">
+            <div class="thumb"><img src="assets/img/portfolio/courriel.png" alt="Illustration d'un e-mail, projet de campagne de phishing" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Sensibilisation</p>
+              <h3>Campagne de phishing avec Gophish &amp; MailHog</h3>
+              <p><b>Problème :</b> mesurer l'exposition des utilisateurs à l'ingénierie sociale sans envoyer de vrais e-mails ni exposer de vrais utilisateurs.</p>
+              <p><b>Solution :</b> laboratoire Docker : Gophish pour créer le scénario, les modèles d'e-mails et la fausse page de connexion ; MailHog comme serveur SMTP de test. Analyse des ouvertures, des clics et des données saisies, puis plan de sensibilisation.</p>
+              <ul class="chips sm"><li>Gophish</li><li>MailHog</li><li>Docker</li><li>Phishing</li></ul>
             </div>
           </article>
 
           <article class="project reveal" data-cat="cyber">
             <div class="thumb"><img src="assets/img/portfolio/ddos1.png" alt="Illustration du projet de simulation d'attaques" loading="lazy"></div>
             <div class="body">
-              <p class="tag">Cybersécurité</p>
+              <p class="tag">Attaque &amp; défense<span class="ctx">Projet académique</span></p>
               <h3>Simulation d'attaques DDoS et malware</h3>
-              <p><b>Problème :</b> mesurer l'impact d'attaques par saturation et de logiciels malveillants.</p>
-              <p><b>Solution :</b> laboratoire PNETLab, simulation, analyse du trafic et mesures de détection et de résilience.</p>
+              <p><b>Problème :</b> mesurer l'impact d'attaques par saturation et de logiciels malveillants sur un service exposé.</p>
+              <p><b>Solution :</b> laboratoire PNETLab, simulation des attaques, analyse du trafic et mesures de détection et de résilience.</p>
               <ul class="chips sm"><li>PNETLab</li><li>DDoS</li><li>Malware</li><li>Détection</li></ul>
             </div>
           </article>
@@ -333,10 +344,10 @@
           <article class="project reveal" data-cat="infra">
             <div class="thumb"><img src="assets/img/portfolio/pfsense.jpeg" alt="Illustration du projet réseau multisite" loading="lazy"></div>
             <div class="body">
-              <p class="tag">Réseaux</p>
+              <p class="tag">Réseau<span class="ctx">Projet académique</span></p>
               <h3>Réseau d'entreprise multisite sécurisé</h3>
               <p><b>Problème :</b> relier plusieurs sites de façon sécurisée et cloisonner les flux.</p>
-              <p><b>Solution :</b> VPN IPsec entre sites, routage dynamique, VLAN et politiques de filtrage Fortigate / pfSense.</p>
+              <p><b>Solution :</b> VPN IPsec entre sites, routage dynamique, segmentation en VLAN et politiques de filtrage Fortigate / pfSense.</p>
               <ul class="chips sm"><li>IPsec</li><li>Fortigate</li><li>pfSense</li><li>VLAN</li></ul>
             </div>
           </article>
@@ -344,90 +355,34 @@
           <article class="project reveal" data-cat="infra cyber">
             <div class="thumb contain"><img src="assets/img/portfolio/aws-logo.png" alt="Logo AWS" loading="lazy"></div>
             <div class="body">
-              <p class="tag">Cloud</p>
+              <p class="tag">Cloud<span class="ctx">Projet académique</span></p>
               <h3>Site web sur Amazon S3 et audit</h3>
               <p><b>Problème :</b> publier un site simplement sans l'exposer inutilement.</p>
-              <p><b>Solution :</b> déploiement sur S3 puis analyse des vulnérabilités et des droits d'accès au bucket.</p>
+              <p><b>Solution :</b> déploiement sur Amazon S3, puis analyse des vulnérabilités et des droits d'accès au bucket.</p>
               <ul class="chips sm"><li>AWS</li><li>S3</li><li>Audit</li></ul>
-            </div>
-          </article>
-
-          <article class="project reveal" data-cat="cyber">
-            <div class="thumb"><img src="assets/img/portfolio/courriel.png" alt="Illustration d'un e-mail, projet de campagne de phishing" loading="lazy"></div>
-            <div class="body">
-              <p class="tag">Cybersécurité</p>
-              <h3>Campagne de phishing avec Gophish &amp; MailHog</h3>
-              <p><b>Problème :</b> tester une campagne de phishing de bout en bout sans envoyer de vrais e-mails ni exposer de vrais utilisateurs.</p>
-              <p><b>Solution :</b> laboratoire conteneurisé avec Docker : Gophish pour créer les modèles d'e-mails, la fausse page de connexion et suivre la campagne, MailHog comme serveur SMTP de test qui intercepte tous les e-mails. Analyse des ouvertures, des clics et des données saisies.</p>
-              <ul class="chips sm"><li>Gophish</li><li>MailHog</li><li>Docker</li><li>SMTP</li><li>Phishing</li></ul>
-            </div>
-          </article>
-
-          <article class="project reveal" data-cat="cyber">
-            <div class="thumb"><img src="assets/img/portfolio/phising.jpeg" alt="Illustration du projet de simulation de phishing" loading="lazy"></div>
-            <div class="body">
-              <p class="tag">Cybersécurité</p>
-              <h3>Simulation de phishing</h3>
-              <p><b>Problème :</b> évaluer la vulnérabilité des utilisateurs à l'ingénierie sociale.</p>
-              <p><b>Solution :</b> scénario de phishing, analyse des facteurs de risque et plan de sensibilisation.</p>
-              <ul class="chips sm"><li>Phishing</li><li>Ingénierie sociale</li><li>Sensibilisation</li></ul>
             </div>
           </article>
 
           <article class="project reveal" data-cat="infra">
             <div class="thumb"><img src="assets/img/portfolio/Wifi1.png" alt="Illustration du projet Wi-Fi sécurisé" loading="lazy"></div>
             <div class="body">
-              <p class="tag">Réseaux</p>
+              <p class="tag">Réseau</p>
               <h3>Wi-Fi sécurisé</h3>
               <p><b>Problème :</b> empêcher les accès non autorisés à un réseau sans fil.</p>
               <p><b>Solution :</b> architecture avec authentification, contrôle d'accès et paramètres de sécurisation adaptés.</p>
               <ul class="chips sm"><li>Wi-Fi</li><li>Authentification</li><li>Contrôle d'accès</li></ul>
             </div>
           </article>
+        </div>
 
-          <article class="project reveal" data-cat="dev">
-            <div class="thumb"><img src="assets/img/portfolio/telemedecine1.png" alt="Aperçu de l'application de télémédecine" loading="lazy"></div>
-            <div class="body">
-              <p class="tag">Application</p>
-              <h3>Application de télémédecine</h3>
-              <p><b>Problème :</b> suivre des patients à distance pendant la COVID-19, sans fuite de données médicales.</p>
-              <p><b>Solution :</b> questionnaire qui calcule un score d'urgence et tableau de bord médecin en temps réel.</p>
-              <ul class="chips sm"><li>Web</li><li>Données de santé</li><li>Dashboard</li></ul>
-            </div>
-          </article>
-
-          <article class="project reveal" data-cat="dev">
-            <div class="thumb"><img src="assets/img/portfolio/outils.jpeg" alt="Illustration du projet de machine learning" loading="lazy"></div>
-            <div class="body">
-              <p class="tag">Data &amp; IA</p>
-              <h3>Détection du diabète par machine learning</h3>
-              <p><b>Problème :</b> repérer plus tôt les risques de diabète.</p>
-              <p><b>Solution :</b> modèle entraîné sur un jeu de données public pour automatiser la prédiction.</p>
-              <ul class="chips sm"><li>Python</li><li>Machine learning</li></ul>
-            </div>
-          </article>
-
-          <article class="project reveal" data-cat="dev">
-            <div class="thumb"><img src="assets/img/portfolio/patrimoine.jpeg" alt="Illustration du projet de gestion de patrimoine" loading="lazy"></div>
-            <div class="body">
-              <p class="tag">Application</p>
-              <h3>Gestion des patrimoines</h3>
-              <p><b>Problème :</b> des données patrimoniales difficiles à organiser et à consulter.</p>
-              <p><b>Solution :</b> application web avec des vues claires et une base de données structurée.</p>
-              <ul class="chips sm"><li>Web</li><li>Base de données</li></ul>
-            </div>
-          </article>
-
-          <article class="project reveal" data-cat="dev">
-            <div class="thumb"><img src="assets/img/portfolio/google.jpeg" alt="Illustration du projet Google Meet Analyser" loading="lazy"></div>
-            <div class="body">
-              <p class="tag">Analyse</p>
-              <h3>Google Meet Analyser</h3>
-              <p><b>Problème :</b> comprendre le fonctionnement technique d'un outil de visioconférence.</p>
-              <p><b>Solution :</b> analyse détaillée de son comportement, de ses protocoles et de sa logique.</p>
-              <ul class="chips sm"><li>Protocoles</li><li>Analyse</li></ul>
-            </div>
-          </article>
+        <div class="other reveal">
+          <h3>Autres projets <span>développement &amp; data</span></h3>
+          <ul class="other-grid">
+            <li><i class="bi bi-file-medical"></i><div><b>Application de télémédecine</b><span>Suivi de patients à distance (COVID-19) : score d'urgence et tableau de bord médecin.</span></div></li>
+            <li><i class="bi bi-cpu"></i><div><b>Détection du diabète par machine learning</b><span>Modèle de prédiction entraîné sur un jeu de données public.</span></div></li>
+            <li><i class="bi bi-building"></i><div><b>Gestion des patrimoines</b><span>Application web et base de données structurée.</span></div></li>
+            <li><i class="bi bi-camera-video"></i><div><b>Google Meet Analyser</b><span>Analyse du fonctionnement technique d'un outil de visioconférence.</span></div></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -437,13 +392,27 @@
       <div class="wrap two-col">
         <div class="reveal">
           <header class="sec-head left">
-            <p class="kicker">05 · Formation</p>
-            <h2>Parcours</h2>
+            <p class="kicker">05 · Parcours</p>
+            <h2>Expérience &amp; formation</h2>
           </header>
+          <p class="tl-label"><i class="bi bi-briefcase"></i> Expérience professionnelle</p>
+          <ol class="timeline">
+            <li>
+              <span class="when">2025 · 6 mois</span>
+              <h3>Ingénieur Réseaux &amp; Sécurité <em>(stage)</em></h3>
+              <p>Secteur de l'énergie · Dakar</p>
+            </li>
+            <li>
+              <span class="when">2023 · 6 mois</span>
+              <h3>Ingénieur Cybersécurité <em>(stage)</em></h3>
+              <p>Secteur bancaire · Dakar</p>
+            </li>
+          </ol>
+          <p class="tl-label"><i class="bi bi-book"></i> Formation</p>
           <ol class="timeline">
             <li>
               <span class="when">2022 – 2026</span>
-              <h3>Diplôme d'ingénieur — Réseaux &amp; télécommunications, spécialité sécurité</h3>
+              <h3>Diplôme d'ingénieur — Réseaux &amp; télécommunications, sécurité des systèmes de communication</h3>
               <p>Université de Technologie de Troyes (UTT)</p>
             </li>
             <li>
@@ -453,7 +422,7 @@
             </li>
             <li>
               <span class="when">2018 – 2020</span>
-              <h3>DUT</h3>
+              <h3>DUT en informatique</h3>
               <p>École Supérieure Polytechnique de Dakar</p>
             </li>
           </ol>
@@ -462,19 +431,20 @@
         <div class="reveal">
           <header class="sec-head left">
             <p class="kicker">06 · Certifications</p>
-            <h2>Certifications</h2>
+            <h2>Certifications &amp; pratique</h2>
           </header>
           <ul class="certs">
             <li><i class="bi bi-patch-check-fill ok"></i><div><b>SecNumacadémie</b><span>ANSSI · 2026</span></div></li>
             <li><i class="bi bi-patch-check-fill ok"></i><div><b>Google Cybersecurity Professional Certificate</b><span>Google · 2025</span></div></li>
             <li><i class="bi bi-patch-check-fill ok"></i><div><b>Fortinet NSE 1, 2 et 3</b><span>Fortinet · 2025</span></div></li>
-            <li><i class="bi bi-hourglass-split wip"></i><div><b>CompTIA Security+</b><span>En cours</span></div></li>
-            <li><i class="bi bi-hourglass-split wip"></i><div><b>Cisco CCNA</b><span>En cours</span></div></li>
-            <li><i class="bi bi-hourglass-split wip"></i><div><b>EBIOS Risk Manager</b><span>En cours</span></div></li>
+            <li><i class="bi bi-hourglass-split wip"></i><div><b>CompTIA Security+</b><span>En préparation</span></div></li>
+            <li><i class="bi bi-hourglass-split wip"></i><div><b>EBIOS Risk Manager</b><span>En préparation</span></div></li>
+            <li><i class="bi bi-hourglass-split wip"></i><div><b>Cisco CCNA</b><span>En préparation</span></div></li>
           </ul>
           <div class="badges">
             <span><i class="bi bi-trophy"></i> TryHackMe · top 2 %</span>
-            <span><i class="bi bi-flag"></i> Root-Me · 415 points</span>
+            <span><i class="bi bi-flag"></i> Root&#8209;Me · 415 points</span>
+            <span><i class="bi bi-cpu"></i> Labshock</span>
             <span><i class="bi bi-translate"></i> Anglais B2</span>
           </div>
         </div>
@@ -507,8 +477,13 @@
 
   <footer class="footer">
     <div class="wrap footer-in">
-      <p>© <span id="year">2026</span> Seydina Laye Diop</p>
-      <a href="#top" class="to-top" aria-label="Revenir en haut"><i class="bi bi-arrow-up"></i></a>
+      <p>© <span id="year">2026</span> Seydina Laye Diop · Ingénieur Cybersécurité</p>
+      <nav class="footer-links" aria-label="Liens">
+        <a href="https://www.linkedin.com/in/seydinalayediop/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/SeydinaDiop" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="cv/CV Seydina DIOP.pdf" target="_blank" rel="noopener noreferrer" aria-label="CV"><i class="bi bi-file-earmark-person"></i></a>
+        <a href="#top" aria-label="Revenir en haut"><i class="bi bi-arrow-up"></i></a>
+      </nav>
     </div>
   </footer>
 
