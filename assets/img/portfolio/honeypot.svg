@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Illustration du tableau de bord du honeypot srv-bdsdiop-01">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1426"/>
+      <stop offset="1" stop-color="#101a33"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#f87171" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#f87171" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#2c3d5e"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+
+  <!-- barre de titre -->
+  <rect x="0" y="0" width="800" height="44" fill="#0a1222"/>
+  <circle cx="22" cy="22" r="5" fill="#f87171"/>
+  <circle cx="40" cy="22" r="5" fill="#fbbf24"/>
+  <circle cx="58" cy="22" r="5" fill="#34d399"/>
+  <text x="84" y="27" fill="#e8eef8" font-family="Consolas, monospace" font-size="15" font-weight="700">srv-bdsdiop-01</text>
+  <text x="222" y="27" fill="#9aa8bd" font-family="Consolas, monospace" font-size="13">· honeypot · supervision</text>
+  <rect x="664" y="12" width="118" height="22" rx="11" fill="#3b1420" stroke="#f87171" stroke-opacity=".6"/>
+  <circle cx="680" cy="23" r="4" fill="#f87171"/>
+  <text x="690" y="27.5" fill="#fca5a5" font-family="Consolas, monospace" font-size="12" font-weight="700">ALERTE ACTIVE</text>
+
+  <!-- indicateurs -->
+  <g font-family="Consolas, monospace">
+    <rect x="20" y="60" width="176" height="74" rx="10" fill="#111c34" stroke="#22314f"/>
+    <text x="34" y="84" fill="#9aa8bd" font-size="12">Tentatives</text>
+    <text x="34" y="118" fill="#e8eef8" font-size="28" font-weight="700">1 284</text>
+    <rect x="212" y="60" width="176" height="74" rx="10" fill="#111c34" stroke="#22314f"/>
+    <text x="226" y="84" fill="#9aa8bd" font-size="12">IP sources</text>
+    <text x="226" y="118" fill="#e8eef8" font-size="28" font-weight="700">312</text>
+    <rect x="404" y="60" width="176" height="74" rx="10" fill="#111c34" stroke="#22314f"/>
+    <text x="418" y="84" fill="#9aa8bd" font-size="12">Services ouverts</text>
+    <text x="418" y="115" fill="#e8eef8" font-size="19" font-weight="700">SSH · FTP · RDP</text>
+  </g>
+
+  <!-- carte des tentatives -->
+  <rect x="20" y="150" width="560" height="280" rx="12" fill="#0d172c" stroke="#22314f"/>
+  <text x="36" y="176" fill="#9aa8bd" font-family="Consolas, monospace" font-size="12">Carte des tentatives</text>
+  <g fill="url(#dots)" opacity=".95">
+    <path d="M70 210 C110 196 170 198 200 214 C214 236 196 254 176 262 C160 290 150 318 136 330 C122 312 120 290 104 276 C82 266 62 244 70 210 Z"/>
+    <path d="M150 336 C170 330 190 342 194 362 C190 388 176 408 164 414 C156 392 146 370 150 336 Z"/>
+    <path d="M262 206 C292 196 330 198 352 210 C350 226 334 234 312 236 C296 244 276 238 266 226 Z"/>
+    <path d="M276 250 C304 246 330 258 338 284 C336 316 318 346 300 360 C288 340 282 312 270 290 C266 272 268 258 276 250 Z"/>
+    <path d="M356 204 C402 192 470 196 520 212 C540 226 536 248 512 258 C492 270 470 266 452 280 C430 278 410 266 392 258 C372 248 354 232 356 204 Z"/>
+    <path d="M470 330 C494 324 520 332 526 350 C518 366 496 370 478 362 C468 352 464 340 470 330 Z"/>
+  </g>
+  <!-- serveur cible -->
+  <circle cx="290" cy="224" r="6" fill="#38bdf8"/>
+  <circle cx="290" cy="224" r="12" fill="none" stroke="#38bdf8" stroke-opacity=".5"/>
+  <!-- origines des tentatives -->
+  <g stroke="#f87171" stroke-opacity=".45" stroke-width="1.4" fill="none">
+    <path d="M140 238 Q215 180 290 224"/>
+    <path d="M470 236 Q380 180 290 224"/>
+    <path d="M310 300 Q330 260 290 224"/>
+    <path d="M500 348 Q420 260 290 224"/>
+    <path d="M168 380 Q210 280 290 224"/>
+  </g>
+  <g>
+    <circle cx="140" cy="238" r="14" fill="url(#glow)"/><circle cx="140" cy="238" r="4" fill="#f87171"/>
+    <circle cx="470" cy="236" r="18" fill="url(#glow)"/><circle cx="470" cy="236" r="5" fill="#f87171"/>
+    <circle cx="310" cy="300" r="12" fill="url(#glow)"/><circle cx="310" cy="300" r="3.5" fill="#f87171"/>
+    <circle cx="500" cy="348" r="12" fill="url(#glow)"/><circle cx="500" cy="348" r="3.5" fill="#f87171"/>
+    <circle cx="168" cy="380" r="10" fill="url(#glow)"/><circle cx="168" cy="380" r="3" fill="#f87171"/>
+    <circle cx="420" cy="226" r="10" fill="url(#glow)"/><circle cx="420" cy="226" r="3" fill="#f87171"/>
+  </g>
+
+  <!-- journal des tentatives -->
+  <rect x="596" y="60" width="184" height="370" rx="12" fill="#0d172c" stroke="#22314f"/>
+  <text x="610" y="84" fill="#9aa8bd" font-family="Consolas, monospace" font-size="12">Dernières tentatives</text>
+  <g font-family="Consolas, monospace" font-size="11">
+    <g transform="translate(610 104)">
+      <rect width="156" height="56" rx="8" fill="#141f3a"/>
+      <text x="10" y="18" fill="#fca5a5" font-weight="700">SSH · 22</text>
+      <text x="10" y="33" fill="#cbd5e1">root / 123456</text>
+      <text x="10" y="47" fill="#7dd3fc">203.0.113.24</text>
+    </g>
+    <g transform="translate(610 168)">
+      <rect width="156" height="56" rx="8" fill="#141f3a"/>
+      <text x="10" y="18" fill="#fca5a5" font-weight="700">RDP · 3389</text>
+      <text x="10" y="33" fill="#cbd5e1">admin / P@ssw0rd</text>
+      <text x="10" y="47" fill="#7dd3fc">198.51.100.7</text>
+    </g>
+    <g transform="translate(610 232)">
+      <rect width="156" height="56" rx="8" fill="#141f3a"/>
+      <text x="10" y="18" fill="#fca5a5" font-weight="700">FTP · 21</text>
+      <text x="10" y="33" fill="#cbd5e1">anonymous / ****</text>
+      <text x="10" y="47" fill="#7dd3fc">192.0.2.55</text>
+    </g>
+    <g transform="translate(610 296)">
+      <rect width="156" height="56" rx="8" fill="#141f3a"/>
+      <text x="10" y="18" fill="#fca5a5" font-weight="700">SSH · 22</text>
+      <text x="10" y="33" fill="#cbd5e1">ubuntu / ubuntu</text>
+      <text x="10" y="47" fill="#7dd3fc">203.0.113.91</text>
+    </g>
+    <rect x="610" y="364" width="156" height="50" rx="8" fill="none" stroke="url(#acc)"/>
+    <text x="622" y="385" fill="#e8eef8" font-weight="700">1 tentative</text>
+    <text x="622" y="402" fill="#9aa8bd">= 1 signal d'alerte</text>
+  </g>
+</svg>
