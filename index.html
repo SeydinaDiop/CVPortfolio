@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Seydina Laye Diop | Ingénieur Cybersécurité — Portfolio</title>
-  <meta name="description" content="Portfolio de Seydina Laye Diop, ingénieur cybersécurité diplômé de l'UTT : SOC, gestion des identités et des accès à privilèges, gouvernance, réseaux. Expériences, projets, certifications, CV et contact.">
-  <meta name="keywords" content="Seydina Laye Diop, Seydina Diop, ingénieur cybersécurité, consultant cybersécurité, SOC, IAM, PAM, Wallix, Splunk, réseaux et sécurité">
+  <title>Seydina Laye Diop | Ingénieur Cybersécurité</title>
+  <meta name="description" content="Seydina Laye Diop, ingénieur cybersécurité diplômé de l'UTT : gestion des identités et des accès, détection et réponse aux incidents, gouvernance, réseaux. Compétences, qualités, projets et certifications.">
+  <meta name="keywords" content="Seydina Laye Diop, Seydina Diop, ingénieur cybersécurité, consultant cybersécurité, SOC, IAM, PAM, SIEM, réseaux et sécurité">
   <meta name="author" content="Seydina Laye Diop">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://seydina-diop.vercel.app/">
@@ -13,14 +13,14 @@
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Seydina Laye Diop - Portfolio">
   <meta property="og:title" content="Seydina Laye Diop | Ingénieur Cybersécurité">
-  <meta property="og:description" content="Ingénieur cybersécurité (UTT) : SOC, IAM / PAM, gouvernance et réseaux. Projets, expériences, certifications et CV.">
+  <meta property="og:description" content="Ingénieur cybersécurité (UTT) : identités et accès, détection, gouvernance et réseaux. Disponible à partir de janvier 2027.">
   <meta property="og:url" content="https://seydina-diop.vercel.app/">
   <meta property="og:image" content="https://seydina-diop.vercel.app/assets/img/profile.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Seydina Laye Diop | Ingénieur Cybersécurité">
-  <meta name="twitter:description" content="Ingénieur cybersécurité (UTT) : SOC, IAM / PAM, gouvernance et réseaux.">
+  <meta name="twitter:description" content="Ingénieur cybersécurité (UTT) : identités et accès, détection, gouvernance et réseaux.">
   <meta name="twitter:image" content="https://seydina-diop.vercel.app/assets/img/profile.jpg">
-  <meta name="theme-color" content="#081120">
+  <meta name="theme-color" content="#070d1a">
   <link rel="icon" href="assets/img/portfolio/s.png">
   <script type="application/ld+json">
     {
@@ -33,521 +33,451 @@
       "alumniOf": "Université de Technologie de Troyes",
       "email": "mailto:pro.seydina.diop@gmail.com",
       "telephone": "+33765831447",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Viroflay",
-        "addressCountry": "FR"
-      },
-      "sameAs": [
-        "https://github.com/SeydinaDiop",
-        "https://www.linkedin.com/in/seydinalayediop/"
-      ]
+      "address": { "@type": "PostalAddress", "addressLocality": "Viroflay", "addressCountry": "FR" },
+      "sameAs": ["https://github.com/SeydinaDiop", "https://www.linkedin.com/in/seydinalayediop/"]
     }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/css/style.css" rel="stylesheet">
-  <style>
-    /* Ajouts : petites règles pour les nouvelles sections, basées sur les styles existants */
-    .card-meta { margin: -4px 0 12px; font-size: .9rem; opacity: .75; }
-    .card-points { margin: 0 0 16px; padding-left: 18px; }
-    .card-points li { margin-bottom: 6px; }
-    .hero-stats { display: flex; flex-wrap: wrap; gap: 12px 28px; margin: 18px 0 0; padding: 0; list-style: none; }
-    .hero-stats li { font-size: .95rem; opacity: .9; }
-    .hero-stats strong { font-family: "Space Grotesk", sans-serif; font-size: 1.15rem; margin-right: 6px; }
-    .status-body ul { padding-left: 18px; }
-    .status-body li { margin-bottom: 6px; }
-  </style>
+  <link href="assets/css/modern.css" rel="stylesheet">
 </head>
 <body>
-  <div class="ambient ambient-left"></div>
-  <div class="ambient ambient-right"></div>
+  <a class="skip" href="#main">Aller au contenu</a>
 
-  <main class="hero-page">
-    <section class="hero" id="hero">
-      <div class="container hero-layout">
-        <div class="hero-copy reveal">
-          <p class="terminal-status"><span></span>SECURE_CONNECTION_ACTIVE</p>
-          <h1>Seydina Laye DIOP</h1>
-          <p class="hero-title">Ingénieur Cybersécurité — Réseaux &amp; Sécurité</p>
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top" aria-label="Accueil">
+        <span class="brand-mark">SD</span>
+        <span class="brand-name">Seydina Diop</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#apport">Ce que j'apporte</a>
+        <a href="#competences">Compétences</a>
+        <a href="#qualites">Qualités</a>
+        <a href="#projets">Projets</a>
+        <a href="#parcours">Parcours</a>
+        <a class="btn btn-sm btn-primary nav-cta" href="#contact">Me contacter</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks"><i class="bi bi-list"></i></button>
+    </div>
+  </header>
 
-          <ul class="hero-stats">
-            <li><strong>2</strong>stages de 6 mois en cybersécurité</li>
-            <li><strong>Top 2 %</strong>TryHackMe (200+ rooms)</li>
-            <li><strong>Bac+5</strong>ingénieur UTT</li>
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="pill"><span class="dot"></span>Disponible à partir de janvier 2027 · CDI · France entière</p>
+          <h1>Seydina Laye <span class="grad">Diop</span></h1>
+          <p class="hero-role">Ingénieur Cybersécurité</p>
+          <p class="hero-lead">
+            Je protège les accès, je détecte les menaces et je structure la sécurité des systèmes d'information.
+            Ingénieur diplômé de l'UTT, <strong>opérationnel rapidement</strong>, curieux et orienté solutions.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contact"><i class="bi bi-chat-dots"></i> Échangeons</a>
+            <a class="btn btn-ghost" href="cv/CV Seydina DIOP.pdf" target="_blank" rel="noopener noreferrer"><i class="bi bi-download"></i> Télécharger mon CV</a>
+          </div>
+          <ul class="hero-social">
+            <li><a href="https://www.linkedin.com/in/seydinalayediop/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+            <li><a href="https://github.com/SeydinaDiop" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a></li>
+            <li><a href="mailto:pro.seydina.diop@gmail.com" aria-label="E-mail"><i class="bi bi-envelope"></i></a></li>
           </ul>
-
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Voir mes projets</a>
-            <a class="button button-secondary" href="cv/CV Seydina DIOP.pdf" target="_blank" rel="noopener noreferrer">Télécharger mon CV</a>
-          </div>
-
-          <div class="availability-banner reveal reveal-delay">
-            <i class="bi bi-broadcast-pin"></i>
-            <p>À la recherche d'un CDI en cybersécurité — disponible à partir de janvier 2027, mobile dans toute la France.</p>
-          </div>
         </div>
 
-        <aside class="hero-panel reveal reveal-delay-2">
-          <div class="status-card">
-            <div class="status-head">
-              <span></span>
-              <span></span>
-              <span></span>
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img src="assets/img/profile.jpg" alt="Portrait de Seydina Laye Diop" width="420" height="420">
+          </div>
+          <div class="float-card fc-1"><i class="bi bi-shield-check"></i><div><b>Identités &amp; accès</b><span>IAM · PAM · MFA</span></div></div>
+          <div class="float-card fc-2"><i class="bi bi-broadcast"></i><div><b>Détection</b><span>SIEM · MITRE ATT&amp;CK</span></div></div>
+          <div class="float-card fc-3"><i class="bi bi-trophy"></i><div><b>Top 2 %</b><span>TryHackMe</span></div></div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="stats">
+          <li><b>Bac+5</b><span>Ingénieur UTT</span></li>
+          <li><b>2</b><span>expériences en cybersécurité</span></li>
+          <li><b>200+</b><span>labs pratiques TryHackMe</span></li>
+          <li><b>B2</b><span>anglais professionnel</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= APPORT ================= -->
+    <section class="section" id="apport">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">01 · Ce que j'apporte</p>
+          <h2>Un profil polyvalent, prêt à renforcer votre équipe sécurité</h2>
+          <p>Quatre façons concrètes dont je peux contribuer, dès les premières semaines.</p>
+        </header>
+
+        <div class="value-grid">
+          <article class="value reveal">
+            <div class="ico"><i class="bi bi-key"></i></div>
+            <h3>Sécuriser les accès</h3>
+            <p>Contrôler qui accède à quoi : gestion des identités, comptes à privilèges, authentification forte et principe du moindre privilège.</p>
+          </article>
+          <article class="value reveal">
+            <div class="ico"><i class="bi bi-binoculars"></i></div>
+            <h3>Détecter &amp; réagir</h3>
+            <p>Analyser les journaux et les alertes, qualifier un incident, suivre une procédure de réponse et en tirer des enseignements.</p>
+          </article>
+          <article class="value reveal">
+            <div class="ico"><i class="bi bi-diagram-3"></i></div>
+            <h3>Structurer la sécurité</h3>
+            <p>Politiques de sécurité, répartition des rôles, continuité d'activité et analyse de risques : donner un cadre clair et partagé.</p>
+          </article>
+          <article class="value reveal">
+            <div class="ico"><i class="bi bi-terminal"></i></div>
+            <h3>Automatiser</h3>
+            <p>Écrire des scripts Python, Bash ou PowerShell pour gagner du temps, fiabiliser les tâches répétitives et exploiter les données.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMPÉTENCES ================= -->
+    <section class="section section-alt" id="competences">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">02 · Compétences</p>
+          <h2>Une base technique large, du réseau à la gouvernance</h2>
+          <p>Ingénieur réseaux et télécoms de formation, spécialisé en cybersécurité.</p>
+        </header>
+
+        <div class="skill-grid">
+          <article class="skill reveal">
+            <header><i class="bi bi-broadcast"></i><h3>Sécurité opérationnelle</h3></header>
+            <ul class="chips">
+              <li>SIEM</li><li>Splunk</li><li>Wazuh</li><li>Analyse de logs</li><li>Gestion des incidents</li><li>MITRE ATT&amp;CK</li><li>Veille CVE</li><li>IDS / IPS</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <header><i class="bi bi-key"></i><h3>Identités &amp; accès</h3></header>
+            <ul class="chips">
+              <li>IAM</li><li>PAM</li><li>Wallix Bastion</li><li>MFA</li><li>Active Directory</li><li>GPO</li><li>Moindre privilège</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <header><i class="bi bi-clipboard-check"></i><h3>Gouvernance &amp; risques</h3></header>
+            <ul class="chips">
+              <li>PSSI</li><li>RACI</li><li>PCA / PRA</li><li>EBIOS RM</li><li>ISO 27001</li><li>Sensibilisation</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <header><i class="bi bi-hdd-network"></i><h3>Réseaux &amp; sécurité périmétrique</h3></header>
+            <ul class="chips">
+              <li>TCP/IP</li><li>VLAN</li><li>Routage</li><li>VPN IPsec</li><li>Fortigate</li><li>pfSense</li><li>Wireshark</li><li>Nmap</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <header><i class="bi bi-cloud"></i><h3>Systèmes &amp; cloud</h3></header>
+            <ul class="chips">
+              <li>Linux</li><li>Windows Server</li><li>VMware</li><li>AWS</li><li>Docker</li><li>Ansible</li><li>CI/CD</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <header><i class="bi bi-code-slash"></i><h3>Automatisation &amp; développement</h3></header>
+            <ul class="chips">
+              <li>Python</li><li>Bash</li><li>PowerShell</li><li>Git</li><li>JavaScript</li><li>SQL / NoSQL</li><li>OWASP Top 10</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="tools reveal" aria-label="Outils utilisés">
+          <p class="tools-label">Outils que j'utilise</p>
+          <div class="marquee">
+            <div class="marquee-track">
+              <img src="assets/img/portfolio/Wallix.jpeg" alt="Wallix">
+              <img src="assets/img/portfolio/splunk.svg" alt="Splunk">
+              <img src="assets/img/portfolio/Wazuh.jpeg" alt="Wazuh">
+              <img src="assets/img/portfolio/fortinet.svg" alt="Fortinet">
+              <img src="assets/img/portfolio/pfsense.jpeg" alt="pfSense">
+              <img src="assets/img/portfolio/solarwinds.svg" alt="SolarWinds">
+              <img src="assets/img/portfolio/nessus.svg" alt="Nessus">
+              <img src="assets/img/portfolio/Nmap.jpeg" alt="Nmap">
+              <img src="assets/img/portfolio/wireshark.png" alt="Wireshark">
+              <img src="assets/img/portfolio/metasploit.jpeg" alt="Metasploit">
+              <img src="assets/img/portfolio/virustotal.jpeg" alt="VirusTotal">
+              <img src="assets/img/portfolio/python.svg" alt="Python">
+              <img src="assets/img/portfolio/Wallix.jpeg" alt="" aria-hidden="true">
+              <img src="assets/img/portfolio/splunk.svg" alt="" aria-hidden="true">
+              <img src="assets/img/portfolio/Wazuh.jpeg" alt="" aria-hidden="true">
+              <img src="assets/img/portfolio/fortinet.svg" alt="" aria-hidden="true">
+              <img src="assets/img/portfolio/pfsense.jpeg" alt="" aria-hidden="true">
+              <img src="assets/img/portfolio/solarwinds.svg" alt="" aria-hidden="true">
+              <img src="assets/img/portfolio/nessus.svg" alt="" aria-hidden="true">
+              <img src="assets/img/portfolio/Nmap.jpeg" alt="" aria-hidden="true">
+              <img src="assets/img/portfolio/wireshark.png" alt="" aria-hidden="true">
+              <img src="assets/img/portfolio/metasploit.jpeg" alt="" aria-hidden="true">
+              <img src="assets/img/portfolio/virustotal.jpeg" alt="" aria-hidden="true">
+              <img src="assets/img/portfolio/python.svg" alt="" aria-hidden="true">
             </div>
-            <div class="status-body">
-              <p class="eyebrow">COMPÉTENCES TECHNIQUES</p>
-              <ul>
-                <li><strong>Sécurité opérationnelle :</strong> SIEM (Splunk, Wazuh), gestion des incidents, playbooks, MITRE ATT&amp;CK.</li>
-                <li><strong>Identités &amp; accès :</strong> IAM, PAM (Wallix Bastion), MFA, Active Directory.</li>
-                <li><strong>Gouvernance :</strong> PSSI, RACI, PCA / PRA, analyse de risques (EBIOS RM).</li>
-                <li><strong>Réseaux :</strong> TCP/IP, VLAN, routage, VPN IPsec, Fortigate, pfSense.</li>
-                <li><strong>Systèmes &amp; cloud :</strong> Linux, Windows Server, AWS, Docker, VMware.</li>
-                <li><strong>Automatisation :</strong> Python, Bash, PowerShell, Git, Ansible.</li>
-              </ul>
-            </div>
           </div>
-
-          <div class="highlight-card">
-            <p class="eyebrow">PROFIL</p>
-            <h2>Ingénieur diplômé de l'UTT, spécialisé en cybersécurité.</h2>
-            <p>
-              J'ai appliqué la sécurité dans deux secteurs critiques, la banque et l'énergie : gestion des accès à privilèges, supervision, réponse aux incidents et gouvernance. J'aide les organisations à sécuriser, superviser et faire évoluer leurs systèmes d'information.
-            </p>
-          </div>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <section class="section-block reveal" id="experiences">
-      <div class="container">
-        <div class="section-header">
-          <h2>EXPÉRIENCES PROFESSIONNELLES</h2>
-          <p>Deux stages de six mois dans des environnements où la sécurité et la disponibilité sont critiques.</p>
-        </div>
+    <!-- ================= QUALITÉS ================= -->
+    <section class="section" id="qualites">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">03 · Qualités</p>
+          <h2>Ce que mes futurs collègues peuvent attendre de moi</h2>
+          <p>Des qualités que je démontre par des faits, pas seulement par des mots.</p>
+        </header>
 
-        <div class="cards-grid">
-          <article class="info-card">
-            <div class="card-icon"><i class="bi bi-lightning-charge"></i></div>
-            <h3>SENELEC — Cybersécurité IT/OT</h3>
-            <p class="card-meta">Mai – novembre 2025 · Dakar · Opérateur national d'électricité</p>
-            <ul class="card-points">
-              <li>Gestion des incidents de sécurité sur un environnement IT et industriel (OT).</li>
-              <li>Rédaction de la PSSI, de la matrice RACI et de playbooks SOC avec les procédures d'escalade.</li>
-              <li>Supervision de l'infrastructure avec SolarWinds et tableaux de bord d'indicateurs pour la direction.</li>
-              <li>Veille sur les vulnérabilités (CVE) et les techniques d'attaque (MITRE ATT&amp;CK).</li>
-            </ul>
-            <ul class="card-tags">
-              <li>Gestion des incidents</li>
-              <li>PSSI</li>
-              <li>Playbooks SOC</li>
-              <li>SolarWinds</li>
-              <li>IT/OT</li>
-            </ul>
+        <div class="quality-grid">
+          <article class="quality reveal">
+            <i class="bi bi-search"></i>
+            <h3>Curieux</h3>
+            <p>Je me forme en continu : plus de 200 labs sur TryHackMe (top 2 % mondial), des challenges sur Root-Me et une veille régulière sur les menaces.</p>
           </article>
-
-          <article class="info-card">
-            <div class="card-icon"><i class="bi bi-bank"></i></div>
-            <h3>Afrika Banque BDK — Sécurité des SI</h3>
-            <p class="card-meta">Février – août 2023 · Dakar · Secteur bancaire</p>
-            <ul class="card-points">
-              <li>Participation au pilotage et à l'administration d'une solution de gestion des accès à privilèges (Wallix Bastion).</li>
-              <li>Automatisation du traitement et de l'analyse des journaux en Python.</li>
-              <li>Campagne de sensibilisation au phishing (KnowBe4) : 92 % des collaborateurs sensibilisés.</li>
-              <li>Contribution à l'amélioration du plan de continuité et de reprise d'activité (PCA / PRA).</li>
-            </ul>
-            <ul class="card-tags">
-              <li>PAM</li>
-              <li>Wallix Bastion</li>
-              <li>Python</li>
-              <li>Sensibilisation</li>
-              <li>PCA / PRA</li>
-            </ul>
+          <article class="quality reveal">
+            <i class="bi bi-compass"></i>
+            <h3>Autonome</h3>
+            <p>Je construis mes propres laboratoires pour tester, comprendre et documenter. Je sais avancer seul et je demande de l'aide au bon moment.</p>
+          </article>
+          <article class="quality reveal">
+            <i class="bi bi-people"></i>
+            <h3>Esprit d'équipe</h3>
+            <p>Habitué aux projets en groupe, je partage ce que je sais et je fais le lien entre profils techniques et non techniques.</p>
+          </article>
+          <article class="quality reveal">
+            <i class="bi bi-lightbulb"></i>
+            <h3>Orienté solutions</h3>
+            <p>Face à un problème, je cherche la cause, je propose une solution réaliste et je vérifie qu'elle fonctionne. Chacun de mes projets suit cette logique.</p>
+          </article>
+          <article class="quality reveal">
+            <i class="bi bi-arrow-repeat"></i>
+            <h3>Adaptable</h3>
+            <p>Formé à Dakar puis en France, je m'intègre vite à de nouveaux environnements, de nouvelles équipes et de nouveaux outils.</p>
+          </article>
+          <article class="quality reveal">
+            <i class="bi bi-check2-circle"></i>
+            <h3>Rigoureux</h3>
+            <p>En sécurité, un détail compte. Je documente ce que je fais et je respecte les procédures, pour que mon travail soit fiable et réutilisable.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section-block reveal" id="competences">
-      <div class="container">
-        <div class="section-header">
-          <h2>MES COMPÉTENCES</h2>
+    <!-- ================= PROJETS ================= -->
+    <section class="section section-alt" id="projets">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">04 · Projets</p>
+          <h2>Des problèmes concrets, des solutions mises en œuvre</h2>
+          <p>Chaque projet part d'un problème réel et aboutit à une solution testée.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filtrer les projets">
+          <button class="filter is-active" data-filter="all">Tous</button>
+          <button class="filter" data-filter="cyber">Cybersécurité</button>
+          <button class="filter" data-filter="infra">Réseaux &amp; cloud</button>
+          <button class="filter" data-filter="dev">Développement &amp; data</button>
         </div>
 
-        <div class="cards-grid">
-          <article class="info-card">
-            <div class="card-icon"><i class="bi bi-shield-lock"></i></div>
-            <h3>Sécurité opérationnelle</h3>
-            <p>Détecter, analyser et traiter les incidents : lecture et corrélation de journaux, règles de détection, procédures d'escalade et retour d'expérience. Je m'entraîne régulièrement en laboratoire et sur des plateformes pratiques (TryHackMe, Root-Me).</p>
-            <ul class="card-tags">
-              <li>SIEM</li>
-              <li>Splunk</li>
-              <li>Wazuh</li>
-              <li>Analyse de logs</li>
-              <li>MITRE ATT&amp;CK</li>
-              <li>Réponse aux incidents</li>
-              <li>Veille CVE</li>
-            </ul>
-          </article>
-
-          <article class="info-card">
-            <div class="card-icon"><i class="bi bi-key"></i></div>
-            <h3>Identités &amp; accès à privilèges</h3>
-            <p>Contrôler qui accède à quoi : intégration d'un bastion PAM en banque (inventaire des comptes à privilèges, coffre de mots de passe, enregistrement des sessions), gestion des identités, authentification forte et Active Directory.</p>
-            <ul class="card-tags">
-              <li>IAM</li>
-              <li>PAM</li>
-              <li>Wallix Bastion</li>
-              <li>MFA</li>
-              <li>Active Directory</li>
-              <li>GPO</li>
-              <li>Moindre privilège</li>
-            </ul>
-          </article>
-
-          <article class="info-card">
-            <div class="card-icon"><i class="bi bi-clipboard-check"></i></div>
-            <h3>Gouvernance &amp; risques</h3>
-            <p>Structurer la sécurité : politique de sécurité, répartition des responsabilités, continuité d'activité, analyse de risques et sensibilisation des utilisateurs.</p>
-            <ul class="card-tags">
-              <li>PSSI</li>
-              <li>RACI</li>
-              <li>PCA / PRA</li>
-              <li>EBIOS RM</li>
-              <li>ISO 27001</li>
-              <li>Sensibilisation</li>
-              <li>Phishing</li>
-            </ul>
-          </article>
-
-          <article class="info-card">
-            <div class="card-icon"><i class="bi bi-diagram-3"></i></div>
-            <h3>Réseaux</h3>
-            <p>Ingénieur réseaux et télécoms de formation : architecture, segmentation, VPN, filtrage et supervision, avec une approche méthodique et orientée infrastructure.</p>
-            <ul class="card-tags">
-              <li>TCP/IP</li>
-              <li>VLAN</li>
-              <li>VPN IPsec</li>
-              <li>Fortigate</li>
-              <li>pfSense</li>
-              <li>Wireshark</li>
-              <li>Nmap</li>
-              <li>SolarWinds</li>
-            </ul>
-          </article>
-
-          <article class="info-card">
-            <div class="card-icon"><i class="bi bi-server"></i></div>
-            <h3>Systèmes, cloud &amp; DevSecOps</h3>
-            <p>Environnements Linux et Windows (installation, durcissement, diagnostic en ligne de commande), virtualisation, cloud AWS et pratiques DevSecOps : Git, Docker, Ansible, CI/CD.</p>
-            <ul class="card-tags">
-              <li>Linux</li>
-              <li>Windows Server</li>
-              <li>VMware</li>
-              <li>AWS</li>
-              <li>Docker</li>
-              <li>Ansible</li>
-              <li>CI/CD</li>
-            </ul>
-          </article>
-
-          <article class="info-card">
-            <div class="card-icon"><i class="bi bi-code-slash"></i></div>
-            <h3>Programmation &amp; web</h3>
-            <p>J'automatise les tâches de sécurité (traitement de logs, scripts d'audit) en Python, Bash et PowerShell. Ma licence en génie logiciel et une expérience freelance en création de sites m'ont donné une bonne base en développement et en sécurité web.</p>
-            <ul class="card-tags">
-              <li>Python</li>
-              <li>Bash</li>
-              <li>PowerShell</li>
-              <li>JavaScript</li>
-              <li>PHP</li>
-              <li>SQL / NoSQL</li>
-              <li>OWASP Top 10</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block reveal" id="projects">
-      <div class="container">
-        <div class="section-header">
-          <h2>PROJETS RÉALISÉS</h2>
-          <p>
-            Chaque projet présente un problème technique identifié, puis la solution que j'ai conçue ou mise en place pour y répondre.
-          </p>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card">
-            <img src="assets/img/portfolio/coffre.jpeg" alt="Aperçu du projet mini PKI et coffre-fort numérique">
-            <div class="project-content">
-              <p class="project-label">Cybersécurité</p>
+        <div class="project-grid" id="projectGrid">
+          <article class="project reveal" data-cat="cyber">
+            <div class="thumb"><img src="assets/img/portfolio/coffre.jpeg" alt="Illustration du projet PKI et coffre-fort numérique" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Cybersécurité</p>
               <h3>Mini PKI &amp; coffre-fort numérique</h3>
-              <p>Objectif : sécuriser des données sensibles et garantir la confiance dans les échanges.<br>Solution : mise en œuvre d'une autorité de certification (émission, vérification et révocation de certificats) et d'un coffre-fort numérique reposant sur le chiffrement et la signature.</p>
-              <ul class="card-tags">
-                <li>Python</li>
-                <li>PKI</li>
-                <li>Cryptographie</li>
-                <li>Certificats X.509</li>
-              </ul>
+              <p><b>Problème :</b> protéger des données sensibles et garantir la confiance dans les échanges.</p>
+              <p><b>Solution :</b> autorité de certification (émission, vérification, révocation) et coffre-fort chiffré en Python.</p>
+              <ul class="chips sm"><li>Python</li><li>PKI</li><li>X.509</li><li>Chiffrement</li></ul>
             </div>
           </article>
 
-          <article class="project-card">
-            <img src="assets/img/portfolio/pfsense.jpeg" alt="Aperçu du projet réseau d'entreprise sécurisé">
-            <div class="project-content">
-              <p class="project-label">Infrastructure</p>
-              <h3>Réseau d'entreprise multisite sécurisé</h3>
-              <p>Objectif : relier plusieurs sites de façon sécurisée et cloisonner les flux.<br>Solution : conception d'une architecture avec VPN IPsec entre sites, routage dynamique, segmentation en VLAN et politiques de filtrage sur Fortigate et pfSense.</p>
-              <ul class="card-tags">
-                <li>VPN IPsec</li>
-                <li>Fortigate</li>
-                <li>pfSense</li>
-                <li>VLAN</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <img src="assets/img/portfolio/ddos1.png" alt="Aperçu du projet simulation d'attaques DDoS et malware">
-            <div class="project-content">
-              <p class="project-label">Simulation</p>
+          <article class="project reveal" data-cat="cyber">
+            <div class="thumb"><img src="assets/img/portfolio/ddos1.png" alt="Illustration du projet de simulation d'attaques" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Cybersécurité</p>
               <h3>Simulation d'attaques DDoS et malware</h3>
-              <p>Objectif : comprendre l'impact d'attaques par saturation et de logiciels malveillants sur un service exposé.<br>Solution : laboratoire virtualisé sous PNETLab, simulation des attaques, analyse du trafic et proposition de mesures de détection, de protection et de résilience.</p>
-              <ul class="card-tags">
-                <li>PNETLab</li>
-                <li>DDoS</li>
-                <li>Malware</li>
-                <li>Résilience</li>
-              </ul>
+              <p><b>Problème :</b> mesurer l'impact d'attaques par saturation et de logiciels malveillants.</p>
+              <p><b>Solution :</b> laboratoire PNETLab, simulation, analyse du trafic et mesures de détection et de résilience.</p>
+              <ul class="chips sm"><li>PNETLab</li><li>DDoS</li><li>Malware</li><li>Détection</li></ul>
             </div>
           </article>
 
-          <article class="project-card project-card-aws">
-            <img src="assets/img/portfolio/aws-logo.png" alt="Logo AWS pour le projet déploiement web sur Amazon S3">
-            <div class="project-content">
-              <p class="project-label">Cloud AWS</p>
-              <h3>Déploiement d'un site web sur Amazon S3</h3>
-              <p>Objectif : publier un site web simplement tout en évaluant son niveau d'exposition.<br>Solution : déploiement sur Amazon S3, puis analyse des vulnérabilités et de la configuration (droits d'accès au bucket) pour identifier et corriger les risques.</p>
-              <ul class="card-tags">
-                <li>AWS</li>
-                <li>Amazon S3</li>
-                <li>Analyse de vulnérabilités</li>
-              </ul>
+          <article class="project reveal" data-cat="infra">
+            <div class="thumb"><img src="assets/img/portfolio/pfsense.jpeg" alt="Illustration du projet réseau multisite" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Réseaux</p>
+              <h3>Réseau d'entreprise multisite sécurisé</h3>
+              <p><b>Problème :</b> relier plusieurs sites de façon sécurisée et cloisonner les flux.</p>
+              <p><b>Solution :</b> VPN IPsec entre sites, routage dynamique, VLAN et politiques de filtrage Fortigate / pfSense.</p>
+              <ul class="chips sm"><li>IPsec</li><li>Fortigate</li><li>pfSense</li><li>VLAN</li></ul>
             </div>
           </article>
 
-          <article class="project-card">
-            <img src="assets/img/portfolio/phising.jpeg" alt="Aperçu du projet simulation de phishing">
-            <div class="project-content">
-              <p class="project-label">Cybersécurité</p>
+          <article class="project reveal" data-cat="infra cyber">
+            <div class="thumb contain"><img src="assets/img/portfolio/aws-logo.png" alt="Logo AWS" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Cloud</p>
+              <h3>Site web sur Amazon S3 et audit</h3>
+              <p><b>Problème :</b> publier un site simplement sans l'exposer inutilement.</p>
+              <p><b>Solution :</b> déploiement sur S3 puis analyse des vulnérabilités et des droits d'accès au bucket.</p>
+              <ul class="chips sm"><li>AWS</li><li>S3</li><li>Audit</li></ul>
+            </div>
+          </article>
+
+          <article class="project reveal" data-cat="cyber">
+            <div class="thumb"><img src="assets/img/portfolio/phising.jpeg" alt="Illustration du projet de simulation de phishing" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Cybersécurité</p>
               <h3>Simulation de phishing</h3>
-              <p>Objectif : mesurer l'impact des techniques d'ingénierie sociale sur les utilisateurs.<br>Solution : conception d'un scénario de phishing pour identifier les facteurs de risque et définir des actions de sensibilisation adaptées.</p>
-              <ul class="card-tags">
-                <li>Phishing</li>
-                <li>Ingénierie sociale</li>
-                <li>Sensibilisation</li>
-              </ul>
+              <p><b>Problème :</b> évaluer la vulnérabilité des utilisateurs à l'ingénierie sociale.</p>
+              <p><b>Solution :</b> scénario de phishing, analyse des facteurs de risque et plan de sensibilisation.</p>
+              <ul class="chips sm"><li>Phishing</li><li>Ingénierie sociale</li><li>Sensibilisation</li></ul>
             </div>
           </article>
 
-          <article class="project-card project-card-wifi">
-            <img src="assets/img/portfolio/Wifi1.png" alt="Aperçu du projet Wi-Fi sécurisé">
-            <div class="project-content">
-              <p class="project-label">Infrastructure</p>
+          <article class="project reveal" data-cat="infra">
+            <div class="thumb"><img src="assets/img/portfolio/Wifi1.png" alt="Illustration du projet Wi-Fi sécurisé" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Réseaux</p>
               <h3>Wi-Fi sécurisé</h3>
-              <p>Objectif : renforcer la sécurité d'un réseau Wi-Fi face aux accès non autorisés.<br>Solution : conception d'une architecture plus robuste avec authentification, contrôle d'accès et paramètres de sécurisation adaptés.</p>
-              <ul class="card-tags">
-                <li>Wi-Fi</li>
-                <li>Réseaux</li>
-                <li>Sécurité</li>
-              </ul>
+              <p><b>Problème :</b> empêcher les accès non autorisés à un réseau sans fil.</p>
+              <p><b>Solution :</b> architecture avec authentification, contrôle d'accès et paramètres de sécurisation adaptés.</p>
+              <ul class="chips sm"><li>Wi-Fi</li><li>Authentification</li><li>Contrôle d'accès</li></ul>
             </div>
           </article>
 
-          <article class="project-card">
-            <img src="assets/img/portfolio/telemedecine1.png" alt="Aperçu du projet application de télémédecine">
-            <div class="project-content">
-              <p class="project-label">Application</p>
-              <h3>Application de télémédecine (contexte COVID-19)</h3>
-              <p>Objectif : suivre les patients à distance pour désengorger les hôpitaux, sans erreur de diagnostic ni fuite de données médicales.<br>Solution : questionnaire intelligent qui calcule un score d'urgence, et interface médecin avec tableau de bord pour surveiller les constantes en temps réel.</p>
-              <ul class="card-tags">
-                <li>Web</li>
-                <li>Suivi patient</li>
-                <li>Données de santé</li>
-              </ul>
+          <article class="project reveal" data-cat="dev">
+            <div class="thumb"><img src="assets/img/portfolio/telemedecine1.png" alt="Aperçu de l'application de télémédecine" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Application</p>
+              <h3>Application de télémédecine</h3>
+              <p><b>Problème :</b> suivre des patients à distance pendant la COVID-19, sans fuite de données médicales.</p>
+              <p><b>Solution :</b> questionnaire qui calcule un score d'urgence et tableau de bord médecin en temps réel.</p>
+              <ul class="chips sm"><li>Web</li><li>Données de santé</li><li>Dashboard</li></ul>
             </div>
           </article>
 
-          <article class="project-card">
-            <img src="assets/img/portfolio/outils.jpeg" alt="Aperçu du projet détection du diabète par intelligence artificielle">
-            <div class="project-content">
-              <p class="project-label">Intelligence artificielle</p>
+          <article class="project reveal" data-cat="dev">
+            <div class="thumb"><img src="assets/img/portfolio/outils.jpeg" alt="Illustration du projet de machine learning" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Data &amp; IA</p>
               <h3>Détection du diabète par machine learning</h3>
-              <p>Objectif : détecter plus rapidement les risques de diabète à partir de données médicales.<br>Solution : modèle de machine learning entraîné sur un jeu de données public pour automatiser la prédiction.</p>
-              <ul class="card-tags">
-                <li>IA</li>
-                <li>Machine learning</li>
-                <li>Santé</li>
-              </ul>
+              <p><b>Problème :</b> repérer plus tôt les risques de diabète.</p>
+              <p><b>Solution :</b> modèle entraîné sur un jeu de données public pour automatiser la prédiction.</p>
+              <ul class="chips sm"><li>Python</li><li>Machine learning</li></ul>
             </div>
           </article>
 
-          <article class="project-card">
-            <img src="assets/img/portfolio/patrimoine.jpeg" alt="Aperçu du projet gestion des patrimoines">
-            <div class="project-content">
-              <p class="project-label">Application</p>
+          <article class="project reveal" data-cat="dev">
+            <div class="thumb"><img src="assets/img/portfolio/patrimoine.jpeg" alt="Illustration du projet de gestion de patrimoine" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Application</p>
               <h3>Gestion des patrimoines</h3>
-              <p>Objectif : mieux organiser et consulter des données de gestion patrimoniale.<br>Solution : application web avec des vues claires et une structuration plus efficace des informations.</p>
-              <ul class="card-tags">
-                <li>Web</li>
-                <li>Base de données</li>
-                <li>Interface</li>
-              </ul>
+              <p><b>Problème :</b> des données patrimoniales difficiles à organiser et à consulter.</p>
+              <p><b>Solution :</b> application web avec des vues claires et une base de données structurée.</p>
+              <ul class="chips sm"><li>Web</li><li>Base de données</li></ul>
             </div>
           </article>
 
-          <article class="project-card">
-            <img src="assets/img/portfolio/google.jpeg" alt="Aperçu du projet Google Meet Analyser">
-            <div class="project-content">
-              <p class="project-label">Analyse</p>
+          <article class="project reveal" data-cat="dev">
+            <div class="thumb"><img src="assets/img/portfolio/google.jpeg" alt="Illustration du projet Google Meet Analyser" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Analyse</p>
               <h3>Google Meet Analyser</h3>
-              <p>Objectif : comprendre le fonctionnement technique et les usages d'un outil collaboratif.<br>Solution : analyse détaillée de Google Meet pour observer son comportement et sa logique de fonctionnement.</p>
-              <ul class="card-tags">
-                <li>Analyse</li>
-                <li>Protocoles</li>
-                <li>Collaboration</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-
-        <section class="tools-showcase">
-          <div class="tools-copy">
-            <p class="tools-kicker">Outils_Cy83rs3curité.sh</p>
-            <h2>Outils Utilisés</h2>
-            <p>
-              Liste non exhaustive d'outils utilisés pour évaluer la sécurité des systèmes d'information, analyser les vulnérabilités, superviser les événements et accompagner les organisations dans la gestion de leurs risques.
-            </p>
-          </div>
-
-          <div class="tools-grid tools-grid-showcase">
-            <article class="tool-logo-card"><img src="assets/img/portfolio/Wallix.jpeg" alt="Wallix"></article>
-            <article class="tool-logo-card"><img src="assets/img/portfolio/splunk.svg" alt="Splunk"></article>
-            <article class="tool-logo-card"><img src="assets/img/portfolio/Wazuh.jpeg" alt="Wazuh"></article>
-            <article class="tool-logo-card"><img src="assets/img/portfolio/fortinet.svg" alt="Fortinet"></article>
-            <article class="tool-logo-card"><img src="assets/img/portfolio/pfsense.jpeg" alt="pfSense"></article>
-            <article class="tool-logo-card"><img src="assets/img/portfolio/solarwinds.svg" alt="SolarWinds"></article>
-            <article class="tool-logo-card"><img src="assets/img/portfolio/nessus.svg" alt="Nessus"></article>
-            <article class="tool-logo-card"><img src="assets/img/portfolio/Nmap.jpeg" alt="Nmap"></article>
-            <article class="tool-logo-card"><img src="assets/img/portfolio/wireshark.png" alt="Wireshark"></article>
-            <article class="tool-logo-card"><img src="assets/img/portfolio/metasploit.jpeg" alt="Metasploit"></article>
-            <article class="tool-logo-card"><img src="assets/img/portfolio/virustotal.jpeg" alt="VirusTotal"></article>
-            <article class="tool-logo-card"><img src="assets/img/portfolio/python.svg" alt="Python"></article>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="section-block reveal" id="certifications">
-      <div class="container">
-        <div class="section-header">
-          <h2>FORMATION &amp; CERTIFICATIONS</h2>
-        </div>
-
-        <div class="cards-grid">
-          <article class="info-card">
-            <div class="card-icon"><i class="bi bi-book"></i></div>
-            <h3>Formation</h3>
-            <ul class="card-points">
-              <li><strong>Diplôme d'ingénieur, réseaux et télécommunications, spécialité sécurité</strong> — Université de Technologie de Troyes (UTT), 2022 – 2026.</li>
-              <li><strong>Licence professionnelle, génie logiciel et systèmes d'information</strong> — École Supérieure Polytechnique de Dakar, 2020 – 2021.</li>
-              <li><strong>DUT</strong> — École Supérieure Polytechnique de Dakar, 2018 – 2020.</li>
-            </ul>
-          </article>
-
-          <article class="info-card">
-            <div class="card-icon"><i class="bi bi-patch-check"></i></div>
-            <h3>Certifications obtenues</h3>
-            <ul class="card-points">
-              <li>SecNumacadémie — ANSSI (2026)</li>
-              <li>Google Cybersecurity Professional Certificate (2025)</li>
-              <li>Fortinet NSE 1, 2 et 3 (2025)</li>
-            </ul>
-            <ul class="card-tags">
-              <li>ANSSI</li>
-              <li>Google</li>
-              <li>Fortinet</li>
-            </ul>
-          </article>
-
-          <article class="info-card">
-            <div class="card-icon"><i class="bi bi-hourglass-split"></i></div>
-            <h3>En cours</h3>
-            <ul class="card-points">
-              <li>CompTIA Security+</li>
-              <li>Cisco CCNA</li>
-              <li>EBIOS Risk Manager</li>
-            </ul>
-            <ul class="card-tags">
-              <li>TryHackMe : top 2 %, 200+ rooms</li>
-              <li>Root-Me : 415 points</li>
-              <li>Anglais B2</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block reveal" id="contact">
-      <div class="container">
-        <div class="section-header">
-          <h2>CONTACT</h2>
-          <p>
-            Disponible à partir de janvier 2027 pour un CDI en cybersécurité, partout en France. Je serais ravi d'échanger sur vos besoins et vos projets.
-          </p>
-        </div>
-
-        <div class="contact-grid">
-          <article class="contact-card">
-            <h3>Mes coordonnées</h3>
-            <div class="contact-card-body">
-              <div class="contact-info">
-                <ul class="contact-list">
-                  <li><i class="bi bi-envelope"></i> <a href="mailto:pro.seydina.diop@gmail.com">pro.seydina.diop@gmail.com</a></li>
-                  <li><i class="bi bi-telephone"></i> <a href="tel:+33765831447">+33 7 65 83 14 47</a></li>
-                  <li><i class="bi bi-geo-alt"></i> Viroflay, France · mobile France entière · permis B</li>
-                  <li><i class="bi bi-file-earmark-text"></i> <a href="cv/CV Seydina DIOP.pdf" target="_blank" rel="noopener noreferrer">Télécharger mon CV</a></li>
-                </ul>
-
-                <div class="social-links">
-                  <a href="https://github.com/SeydinaDiop" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
-                  <a href="https://www.linkedin.com/in/seydinalayediop/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                </div>
-              </div>
-              <img class="contact-photo" src="assets/img/profile.jpg" alt="Photo de Seydina Diop">
+              <p><b>Problème :</b> comprendre le fonctionnement technique d'un outil de visioconférence.</p>
+              <p><b>Solution :</b> analyse détaillée de son comportement, de ses protocoles et de sa logique.</p>
+              <ul class="chips sm"><li>Protocoles</li><li>Analyse</li></ul>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section-block reveal">
-      <div class="container">
-        <p class="contact-highlight">Unissons nos forces pour l'excellence en cybersécurité.</p>
+    <!-- ================= PARCOURS ================= -->
+    <section class="section" id="parcours">
+      <div class="wrap two-col">
+        <div class="reveal">
+          <header class="sec-head left">
+            <p class="kicker">05 · Formation</p>
+            <h2>Parcours</h2>
+          </header>
+          <ol class="timeline">
+            <li>
+              <span class="when">2022 – 2026</span>
+              <h3>Diplôme d'ingénieur — Réseaux &amp; télécommunications, spécialité sécurité</h3>
+              <p>Université de Technologie de Troyes (UTT)</p>
+            </li>
+            <li>
+              <span class="when">2020 – 2021</span>
+              <h3>Licence professionnelle — Génie logiciel et systèmes d'information</h3>
+              <p>École Supérieure Polytechnique de Dakar</p>
+            </li>
+            <li>
+              <span class="when">2018 – 2020</span>
+              <h3>DUT</h3>
+              <p>École Supérieure Polytechnique de Dakar</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="reveal">
+          <header class="sec-head left">
+            <p class="kicker">06 · Certifications</p>
+            <h2>Certifications</h2>
+          </header>
+          <ul class="certs">
+            <li><i class="bi bi-patch-check-fill ok"></i><div><b>SecNumacadémie</b><span>ANSSI · 2026</span></div></li>
+            <li><i class="bi bi-patch-check-fill ok"></i><div><b>Google Cybersecurity Professional Certificate</b><span>Google · 2025</span></div></li>
+            <li><i class="bi bi-patch-check-fill ok"></i><div><b>Fortinet NSE 1, 2 et 3</b><span>Fortinet · 2025</span></div></li>
+            <li><i class="bi bi-hourglass-split wip"></i><div><b>CompTIA Security+</b><span>En cours</span></div></li>
+            <li><i class="bi bi-hourglass-split wip"></i><div><b>Cisco CCNA</b><span>En cours</span></div></li>
+            <li><i class="bi bi-hourglass-split wip"></i><div><b>EBIOS Risk Manager</b><span>En cours</span></div></li>
+          </ul>
+          <div class="badges">
+            <span><i class="bi bi-trophy"></i> TryHackMe · top 2 %</span>
+            <span><i class="bi bi-flag"></i> Root-Me · 415 points</span>
+            <span><i class="bi bi-translate"></i> Anglais B2</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="cta reveal">
+          <div class="cta-copy">
+            <p class="kicker">07 · Contact</p>
+            <h2>Vous cherchez un ingénieur cybersécurité motivé et opérationnel&nbsp;?</h2>
+            <p>Je suis disponible à partir de janvier 2027 pour un CDI, partout en France. Parlons de vos besoins : un échange de 15 minutes suffit pour voir si mon profil vous correspond.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="mailto:pro.seydina.diop@gmail.com?subject=Opportunit%C3%A9%20cybers%C3%A9curit%C3%A9"><i class="bi bi-envelope"></i> M'écrire</a>
+              <a class="btn btn-ghost" href="cv/CV Seydina DIOP.pdf" target="_blank" rel="noopener noreferrer"><i class="bi bi-download"></i> Mon CV</a>
+            </div>
+          </div>
+          <ul class="contact-list">
+            <li><i class="bi bi-envelope"></i><a href="mailto:pro.seydina.diop@gmail.com">pro.seydina.diop@gmail.com</a></li>
+            <li><i class="bi bi-telephone"></i><a href="tel:+33765831447">+33 7 65 83 14 47</a></li>
+            <li><i class="bi bi-linkedin"></i><a href="https://www.linkedin.com/in/seydinalayediop/" target="_blank" rel="noopener noreferrer">linkedin.com/in/seydinalayediop</a></li>
+            <li><i class="bi bi-geo-alt"></i><span>Viroflay (78) · mobile France entière · permis B</span></li>
+          </ul>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>© Seydina Laye DIOP — Portfolio. Tous droits réservés.</p>
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <p>© <span id="year">2026</span> Seydina Laye Diop</p>
+      <a href="#top" class="to-top" aria-label="Revenir en haut"><i class="bi bi-arrow-up"></i></a>
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/app.js"></script>
 </body>
 </html>
