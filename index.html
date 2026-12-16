@@ -190,36 +190,59 @@
           </article>
         </div>
 
-        <div class="tools reveal" aria-label="Outils utilisés">
-          <p class="tools-label">Outils que j'utilise</p>
-          <div class="marquee">
-            <div class="marquee-track">
-              <img src="assets/img/portfolio/Wallix.jpeg" alt="Wallix">
-              <img src="assets/img/portfolio/splunk.svg" alt="Splunk">
-              <img src="assets/img/portfolio/Wazuh.jpeg" alt="Wazuh">
-              <img src="assets/img/portfolio/fortinet.svg" alt="Fortinet">
-              <img src="assets/img/portfolio/pfsense.jpeg" alt="pfSense">
-              <img src="assets/img/portfolio/solarwinds.svg" alt="SolarWinds">
-              <img src="assets/img/portfolio/nessus.svg" alt="Nessus">
-              <img src="assets/img/portfolio/Nmap.jpeg" alt="Nmap">
-              <img src="assets/img/portfolio/wireshark.png" alt="Wireshark">
-              <img src="assets/img/portfolio/metasploit.jpeg" alt="Metasploit">
-              <img src="assets/img/portfolio/virustotal.jpeg" alt="VirusTotal">
-              <img src="assets/img/portfolio/python.svg" alt="Python">
-              <img src="assets/img/portfolio/Wallix.jpeg" alt="" aria-hidden="true">
-              <img src="assets/img/portfolio/splunk.svg" alt="" aria-hidden="true">
-              <img src="assets/img/portfolio/Wazuh.jpeg" alt="" aria-hidden="true">
-              <img src="assets/img/portfolio/fortinet.svg" alt="" aria-hidden="true">
-              <img src="assets/img/portfolio/pfsense.jpeg" alt="" aria-hidden="true">
-              <img src="assets/img/portfolio/solarwinds.svg" alt="" aria-hidden="true">
-              <img src="assets/img/portfolio/nessus.svg" alt="" aria-hidden="true">
-              <img src="assets/img/portfolio/Nmap.jpeg" alt="" aria-hidden="true">
-              <img src="assets/img/portfolio/wireshark.png" alt="" aria-hidden="true">
-              <img src="assets/img/portfolio/metasploit.jpeg" alt="" aria-hidden="true">
-              <img src="assets/img/portfolio/virustotal.jpeg" alt="" aria-hidden="true">
-              <img src="assets/img/portfolio/python.svg" alt="" aria-hidden="true">
-            </div>
-          </div>
+        <div class="tools-head reveal">
+          <h3>Ma boîte à outils</h3>
+          <p>Les outils que j'utilise pour superviser, tester, protéger et automatiser.</p>
+        </div>
+        <div class="tool-grid">
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/Wallix.jpeg" alt="Logo Wallix Bastion" loading="lazy" class="pos-top"></div>
+            <figcaption><b>Wallix Bastion</b><span>Gestion des accès à privilèges</span></figcaption>
+          </figure>
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/splunk.svg" alt="Logo Splunk" loading="lazy"></div>
+            <figcaption><b>Splunk</b><span>SIEM · analyse de logs</span></figcaption>
+          </figure>
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/Wazuh.jpeg" alt="Logo Wazuh" loading="lazy"></div>
+            <figcaption><b>Wazuh</b><span>SIEM · détection</span></figcaption>
+          </figure>
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/fortinet.svg" alt="Logo Fortinet" loading="lazy"></div>
+            <figcaption><b>Fortinet</b><span>Pare-feu nouvelle génération</span></figcaption>
+          </figure>
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/pfsense.jpeg" alt="Logo pfSense" loading="lazy"></div>
+            <figcaption><b>pfSense</b><span>Pare-feu · VPN</span></figcaption>
+          </figure>
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/solarwinds.svg" alt="Logo SolarWinds" loading="lazy"></div>
+            <figcaption><b>SolarWinds</b><span>Supervision réseau</span></figcaption>
+          </figure>
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/nessus.svg" alt="Logo Nessus" loading="lazy"></div>
+            <figcaption><b>Nessus</b><span>Scan de vulnérabilités</span></figcaption>
+          </figure>
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/Nmap.jpeg" alt="Logo Nmap" loading="lazy"></div>
+            <figcaption><b>Nmap</b><span>Cartographie réseau</span></figcaption>
+          </figure>
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/wireshark.png" alt="Logo Wireshark" loading="lazy"></div>
+            <figcaption><b>Wireshark</b><span>Analyse de trafic</span></figcaption>
+          </figure>
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/metasploit.jpeg" alt="Logo Metasploit" loading="lazy"></div>
+            <figcaption><b>Metasploit</b><span>Tests d'intrusion</span></figcaption>
+          </figure>
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/virustotal.jpeg" alt="Logo VirusTotal" loading="lazy"></div>
+            <figcaption><b>VirusTotal</b><span>Analyse de fichiers suspects</span></figcaption>
+          </figure>
+          <figure class="tool reveal">
+            <div class="tool-img"><img src="assets/img/portfolio/python.svg" alt="Logo Python" loading="lazy"></div>
+            <figcaption><b>Python</b><span>Automatisation · scripts</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -326,6 +349,17 @@
               <p><b>Problème :</b> publier un site simplement sans l'exposer inutilement.</p>
               <p><b>Solution :</b> déploiement sur S3 puis analyse des vulnérabilités et des droits d'accès au bucket.</p>
               <ul class="chips sm"><li>AWS</li><li>S3</li><li>Audit</li></ul>
+            </div>
+          </article>
+
+          <article class="project reveal" data-cat="cyber">
+            <div class="thumb"><img src="assets/img/portfolio/courriel.png" alt="Illustration d'un e-mail, projet de campagne de phishing" loading="lazy"></div>
+            <div class="body">
+              <p class="tag">Cybersécurité</p>
+              <h3>Campagne de phishing avec Gophish &amp; MailHog</h3>
+              <p><b>Problème :</b> tester une campagne de phishing de bout en bout sans envoyer de vrais e-mails ni exposer de vrais utilisateurs.</p>
+              <p><b>Solution :</b> laboratoire conteneurisé avec Docker : Gophish pour créer les modèles d'e-mails, la fausse page de connexion et suivre la campagne, MailHog comme serveur SMTP de test qui intercepte tous les e-mails. Analyse des ouvertures, des clics et des données saisies.</p>
+              <ul class="chips sm"><li>Gophish</li><li>MailHog</li><li>Docker</li><li>SMTP</li><li>Phishing</li></ul>
             </div>
           </article>
 
