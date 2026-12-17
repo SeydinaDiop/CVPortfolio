@@ -126,7 +126,7 @@ p { margin: 0; }
 .stats li:last-child { border-right: 0; }
 .stats b { display: block; font-family: var(--head); font-weight: 600; font-size: 2rem; color: var(--accent); font-variant-numeric: lining-nums tabular-nums; }
 .stats span { color: var(--muted); font-size: .9rem; }
-.stats b .unit { font-style: normal; font-size: .55em; font-weight: 700; color: var(--text); white-space: nowrap; }
+.stats b .unit { font-style: normal; font-size: 1em; font-weight: inherit; color: inherit; }
 
 /* ---------- Sections ---------- */
 .section { padding: 96px 0; }
@@ -310,7 +310,9 @@ p { margin: 0; }
   .tool figcaption span { font-size: .76rem; }
   .btn { padding: 12px 18px; }
   .stats li { padding: 18px 16px; }
-  .stats b { font-size: 1.25rem; white-space: nowrap; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats b { font-size: 1.15rem; white-space: nowrap; }
+  .stats b .unit { white-space: normal; }
   .filter { padding: 9px 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
