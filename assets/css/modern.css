@@ -126,6 +126,7 @@ p { margin: 0; }
 .stats li:last-child { border-right: 0; }
 .stats b { display: block; font-family: var(--head); font-weight: 600; font-size: 2rem; color: var(--accent); font-variant-numeric: lining-nums tabular-nums; }
 .stats span { color: var(--muted); font-size: .9rem; }
+.stats span strong { font-weight: 700; color: var(--text); }
 
 /* ---------- Sections ---------- */
 .section { padding: 96px 0; }
